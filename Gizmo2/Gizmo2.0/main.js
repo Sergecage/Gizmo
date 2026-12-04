@@ -20,6 +20,7 @@ const levels = {
   1: LevelOne,
   //2: levelTwo,
   //3: levelThree,
+  christmas: Christmas,
 };
 
 window.addEventListener("load", function () {
