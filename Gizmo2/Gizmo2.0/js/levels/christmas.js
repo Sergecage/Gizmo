@@ -5,11 +5,10 @@ export const Christmas = {
     layer3: "",
     layer4: "",
   },
-  enemyInterval: 3000,
-  enemy: "",
-  enemyImage: "",
+  lightsInterval: 3000,
+  enemy: "none",
   cookieGoal: 10,
-  music: "",
+  music: "christmas",
   treeImg: "",
 };
 export function showChristmas() {
@@ -23,4 +22,9 @@ export function showChristmas() {
 
   christmas.append(christmasIcon);
   words.append(christmasIcon);
+
+  christmas.addEventListener("click", ()=> {
+    christmas.remove();
+    startGame("Christmas");
+  })
 }

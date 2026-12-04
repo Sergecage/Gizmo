@@ -12,6 +12,7 @@ import { Music } from "./js/music.js";
 import { Cookie } from "./js/cookie.js";
 import { showPop } from "./js/popUp.js";
 import { LevelOne } from "./js/levels/levelOne.js";
+import { Christmas, showChristmas } from "./js/levels/christmas.js";
 import { MobileControls } from "./js/mobileControls.js";
 import { updateOrientation } from "./js/orientation.js";
 
@@ -19,6 +20,7 @@ const levels = {
   1: LevelOne,
   //2: levelTwo,
   //3: levelThree,
+  christmas: Christmas,
 };
 
 window.addEventListener("load", function () {
@@ -167,4 +169,5 @@ window.addEventListener("load", function () {
   }
   game.draw(ctx);
   showPop(startGame);
+  showChristmas(startGame)
 });
