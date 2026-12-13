@@ -169,5 +169,5 @@ window.addEventListener("load", function () {
   }
   game.draw(ctx);
   showPop(startGame);
-  showChristmas(startGame)
+  showChristmas(startGame);
 });
