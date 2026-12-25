@@ -37,8 +37,7 @@ body {
 #enemy_greml,
 #lives,
 #layer3,
-#layer4,
-#christmas {
+#layer4 {
   display: none;
 }
 
@@ -184,7 +183,9 @@ button {
   transform: translateY(-2px);
   box-shadow: 0 2px 0 #0d47a1;
 }
-
+#christmas {
+  display: flex;
+}
 .mobile-controls {
   display: flex;
   position: absolute;
