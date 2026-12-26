@@ -186,6 +186,8 @@ button {
 #christmas {
   position: absolute;
   top: 30%;
+  width: 3em;
+  height: 2.6em;
   display: flex;
   color: #f7f3f3;
 }
