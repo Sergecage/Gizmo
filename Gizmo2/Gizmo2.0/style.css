@@ -190,6 +190,7 @@ button {
   height: 2.6em;
   display: flex;
   color: #f7f3f3;
+  cursor: pointer;
 }
 .mobile-controls {
   display: flex;
