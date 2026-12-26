@@ -185,6 +185,7 @@ button {
 }
 #christmas {
   display: flex;
+  color: #f7f3f3;
 }
 .mobile-controls {
   display: flex;
