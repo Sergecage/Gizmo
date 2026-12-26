@@ -184,6 +184,8 @@ button {
   box-shadow: 0 2px 0 #0d47a1;
 }
 #christmas {
+  position: absolute;
+  top: 30%;
   display: flex;
   color: #f7f3f3;
 }
