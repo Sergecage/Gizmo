@@ -1,6 +1,6 @@
 export const Christmas = {
   background: {
-    layer1: "",
+    layer1: "game-beta/assets/img/SnowHouse4.png",
     layer2: "",
     layer3: "",
     layer4: "",
