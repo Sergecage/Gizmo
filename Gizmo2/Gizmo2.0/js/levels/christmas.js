@@ -10,7 +10,7 @@ export const Christmas = {
   cookieGoal: 10,
   cookie: "lights",
   music: "christmas",
-  treeImg: "",
+  treeImg: "Tree",
 };
 export function showChristmas() {
   const christmas = document.getElementById("christmas");
