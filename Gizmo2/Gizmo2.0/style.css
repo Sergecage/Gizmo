@@ -192,6 +192,10 @@ button {
   color: #f7f3f3;
   cursor: pointer;
 }
+
+.christmas-words {
+  color: #fff;
+}
 .mobile-controls {
   display: flex;
   position: absolute;
