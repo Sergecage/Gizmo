@@ -20,6 +20,7 @@ export function showChristmas() {
 
   const words = document.createElement("h6");
   words.innerText = "Christmas level";
+  words.className = "christmas-words";
 
   christmas.append(christmasIcon);
   words.append(christmasIcon);
