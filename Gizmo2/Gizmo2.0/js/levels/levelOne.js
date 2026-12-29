@@ -9,6 +9,7 @@ export const LevelOne = {
   enemyInterval: 5000,
   enemy: "evilGreml",
   enemyImage: "enemy_greml",
+  collectible: "cookie",
   cookieGoal: 10,
   music: "backMusicOne",
 };
