@@ -20,16 +20,6 @@ export function showChristmas() {
     return;
   }
 
-  const christmasIcon = document.createElement("div");
-  christmasIcon.className = "christmas-icon";
-
-  const words = document.createElement("h6");
-  words.innerText = "Christmas level";
-  words.className = "christmas-words";
-
-  christmas.append(christmasIcon);
-  words.append(christmasIcon);
-
   christmas.addEventListener("click", () => {
     christmas.remove();
     startGame("Christmas");
