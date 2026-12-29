@@ -15,6 +15,11 @@ export const Christmas = {
 export function showChristmas() {
   const christmas = document.getElementById("christmas");
 
+  if (!christmasIcon) {
+    console.error("Christmas icon wasn't found");
+    return;
+  }
+
   const christmasIcon = document.createElement("div");
   christmasIcon.className = "christmas-icon";
 
