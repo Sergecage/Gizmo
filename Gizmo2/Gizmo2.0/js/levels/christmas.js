@@ -8,7 +8,7 @@ export const Christmas = {
   lightsInterval: 3000,
   enemy: "none",
   cookieGoal: 10,
-  cookie: "lights",
+  collectible: "lights",
   music: "christmas",
   treeImg: "Tree",
 };
