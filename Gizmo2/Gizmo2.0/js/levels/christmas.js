@@ -13,6 +13,7 @@ export const Christmas = {
   treeImg: "Tree",
 };
 export function showChristmas() {
+  const christmasContainer = document.createElement("div");
   const christmas = document.getElementById("christmas");
 
   if (!christmasIcon) {
