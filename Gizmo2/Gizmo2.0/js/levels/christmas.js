@@ -19,6 +19,7 @@ export function showChristmas() {
   const christmas = document.getElementById("christmas");
 
   const christmasWords = document.createElement("h3");
+  christmasWords.className = "christmas-words";
 
   if (!christmasIcon) {
     console.error("Christmas icon wasn't found");
