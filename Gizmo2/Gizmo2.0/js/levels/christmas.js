@@ -14,6 +14,7 @@ export const Christmas = {
 };
 export function showChristmas() {
   const christmasContainer = document.createElement("div");
+  christmasContainer.className = "christmas-container";
   const christmas = document.getElementById("christmas");
 
   if (!christmasIcon) {
