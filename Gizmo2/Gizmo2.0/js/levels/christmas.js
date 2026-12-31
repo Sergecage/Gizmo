@@ -29,8 +29,8 @@ export function showChristmas() {
     return;
   }
 
-  christmas.addEventListener("click", () => {
-    christmas.remove();
+  christmasContainer.addEventListener("click", () => {
+    christmasContainer.remove();
     startGame("Christmas");
   });
 }
