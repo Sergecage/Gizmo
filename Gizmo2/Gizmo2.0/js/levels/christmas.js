@@ -20,6 +20,7 @@ export function showChristmas() {
 
   const christmasWords = document.createElement("h3");
   christmasWords.className = "christmas-words";
+  christmasWords.innerText = "Winter Level";
 
   if (!christmasIcon) {
     console.error("Christmas icon wasn't found");
