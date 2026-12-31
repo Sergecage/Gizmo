@@ -22,6 +22,8 @@ export function showChristmas() {
   christmasWords.className = "christmas-words";
   christmasWords.innerText = "Winter Level";
 
+  christmasContainer.append(christmas, christmasWords);
+
   if (!christmasIcon) {
     console.error("Christmas icon wasn't found");
     return;
